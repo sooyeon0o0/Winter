@@ -1,4 +1,5 @@
 // api/api.js
+//응애
 import express from 'express';
 import pool, { testConnection } from '../db/connect.js';
 
